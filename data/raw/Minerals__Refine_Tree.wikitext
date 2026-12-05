@@ -439,7 +439,7 @@
 | req = 105 }}
 {{RN|108| max = 1 | rfp = 1e2,870
 | rfp increase = 
-| effect = Max PIP now boosts sacrifice dust gain (x???)
+| effect = Max PIP now boosts sacrifice dust gain (x(Max PIP))
 | req = 107 }}
 {{RN|109| max = 1 | rfp = 1e2,940
 | rfp increase = 
@@ -508,7 +508,7 @@
 | req = 114 }}
 {{RN|125| max = 25 | rfp = 1e4,900<!-- prior to ach.: 1e21,000 -->
 | rfp increase = x1e25
-| effect = Adds Refine Node 125 as a Singularity Mult Factor
+| effect = Adds Refine Node 125 as a Singularity Mult Factor (+x0.004 per level, max x1.1)
 | req = 119 }}
 {{RN|126| max = 1 | rfp = 1e5,000
 | rfp increase = 
@@ -527,8 +527,8 @@
 | effect = Adds Refine Points to Singularity Mult Effects
 | req = 126,127 }}
 {{RN|130| max = 20 | rfp = 1e5,450<!-- prior to ach.: 1e21,550 -->
-| rfp increase = x1e35(?)
-| effect = Multiples Refine Node 125 Effect by x?
+| rfp increase = x1e35
+| effect = Multiples Refine Node 125 Effect by (+x0.005 per level, max x1.1)
 | req = 114 }}
 {{RN|131| max = 1 | rfp = 1e5,550
 | rfp increase = 
@@ -584,7 +584,7 @@
 | req = 10 }}
 {{RN|144| max = 6 | rfp = 1e7,700
 | rfp increase = 1e100
-| effect = Particle Rank boosts gold: ^X (+0.01 per rank)
+| effect = Particle Rank boosts gold: ^X ((+0.01 in first level, after +0.002 per level, max +0.02) per rank)
 | req = 143 }}
 {{RN|145| max = 1 | rfp = 1e8,000
 | rfp increase = 
@@ -778,37 +778,37 @@
 | rfp increase = 
 | effect = Epsilon Points generation is stronger based on your current Epsilon Points x1 (+0.01 per 10K Epsilon Points, capped at x10)
 | req = 137 }}
-{{RN|193| max = 1 | rfp = ???
+{{RN|193| max = 1 | rfp = e225,000
 | rfp increase = 
-| effect = ???
-| req = ??? }}
-{{RN|194| max = 1 | rfp = ???
+| effect = Delta Particle Prestige resets nothing and is automatically performed every frame
+| req = 192 }}
+{{RN|194| max = 1 | rfp = e450,000
 | rfp increase = 
-| effect = ???
-| req = ??? }}
-{{RN|195| max = 1 | rfp = ???
+| effect = Refine Node 186 effect is better based on your Spark Luck ^0.5 (xX)
+| req = 192 }}
+{{RN|195| max = 1 | rfp = e1,000,000
 | rfp increase = 
-| effect = ???
-| req = ??? }}
+| effect = Increase the total number of sparks you can equip by 1. Allows you to start Sun Tarot challenge
+| req = 194 }}
 | colspan=6 style="text-align:center;background-color:red"| '''Note: Sun challenge completion further lowers the cost of the following nodes (divides by e100,000,000) to the listed values .'''
 {{RN|196| max = 10 | rfp = e1,100,000
-| rfp increase = 
-| effect = Multiplies Spark Mastery Gain on Spark Spawn by xX
+| rfp increase = e100,000
+| effect = Multiplies Spark Mastery Gain on Spark Spawn by x(2^Level)
 | req = 185 }}
-{{RN|197| max = 1 | rfp = ???
+{{RN|197| max = 1 | rfp = e1,200,000
 | rfp increase = 
-| effect = ???
-| req = ??? }}
-{{RN|198| max = 1 | rfp = ???
+| effect = Multiplies Singular Tree Node A14 Efficiency by x1.25
+| req = 194 }}
+{{RN|198| max = 1 | rfp = e1,350,000
 | rfp increase = 
-| effect = ???
-| req = ??? }}
-{{RN|199| max = 1 | rfp = ???
+| effect = Multiplies Singular Tree Node A16 Efficiency by x1.25
+| req = 191 }}
+{{RN|199| max = 1 | rfp = e1,500,000
 | rfp increase = 
-| effect = ???
-| req = ??? }}
+| effect = Increases total sparks you can equip by 1.
+| req = 191 }}
 {{RN|200| max = 5 | rfp = e1,600,000
-| rfp increase = 
+| rfp increase = e200,000
 | effect = Multiplies Mastery Gain on Spark Destroy by xX
 | req = 184 }}
 |}
