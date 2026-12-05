@@ -45,7 +45,7 @@ Main page: ''[[Trials]]'' <br>Trials are the Unity version of eternity challenge
 
 
 == Relics ==
-Main page: ''[[Relics]]'' <br>Relics are powerful artifacts that provide various bonuses across different game stages. Relics are purchased using Gold earned from Attack runs. As of update V1.068, there are a total of 7'''0''' unique relics, each unlocking at specific Attack levels.
+Main page: ''[[Relics]]'' <br>Relics are powerful artifacts that provide various bonuses across different game stages. Relics are purchased using Gold earned from Attack runs. As of update V1.068, there are a total of 7'''5''' unique relics, each unlocking at specific Attack levels.
 [[File:Relics tab.png|none|thumb|The Relics tab]]
 
 == Attacks ==

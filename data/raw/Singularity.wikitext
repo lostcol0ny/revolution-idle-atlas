@@ -101,7 +101,7 @@ At various atom thresholds you will gain a buff or penalty. These buffs/penaltie
 |-
 |PENALTY
 |1.00e1000
-|^0.014
+|^0.033
 |Atoms Gain
 |Weakened with Singularity Tree Node 6.2
 |-
@@ -113,21 +113,33 @@ At various atom thresholds you will gain a buff or penalty. These buffs/penaltie
 |-
 |PENALTY
 |1.00e3000
-|^0.333
+|^0.667
 |Atoms Gain
 |
 |-
 |PENALTY
 |1.00e5000
-|^0.2
+|^0.5
+|Atoms Gain
+|Weakened with RN156
+|-
+|PENALTY
+|1.00e10000
+|^0.02
+|Atoms Gain
+|Weakened with RN157 and Blue Spark
+|-
+|PENALTY
+|1.00e25000
+|^0.1
 |Atoms Gain
 |
 |-
 |PENALTY
-|1.00e10000
-|^0.1
+|1.00e50000
+|^0.2
 |Atoms Gain
-|Seems to prevent post-endgame progression
+|
 |}*Values stated to be unmodifiable may be modifiable later in progression
 
 == Singularity Mult Gain Factors ==
@@ -175,6 +187,12 @@ Whenever you Singularize you will gain a bonus to Singularity Mult which determi
 |Completed Pentacles Challenges
 |-
 |Completed Cups Challenges
+|-
+|Particle Rank
+|Rank 3
+|-
+|Particle Tier
+|Tier 5
 |}
 
 == Milestones ==
@@ -482,7 +500,7 @@ Unlocked at 5 Singularities. Each individual tree node can be levelled up multip
 
 == Houses ==
 [[File:Screenshot 2026-08-11 103128.png|thumb|The Houses tab]]
-Unlocked at 32 Singularities. An advanced version of Astrology; you get a Singular Zodiac when Singularizing with 1e1000 Atoms or more. Zodiacs must be placed in their matching House on the circle. Each spot is numbered with roman numerals, starting with I at the west, and moving counter-clockwise. A second effect is unlocked at the Divine rarity, and a third is unlocked at Rainbow rarity (inaccessible as of writing). Each Singular Zodiac also has a level just like Common Zodiacs, and this level is based on the two Singular Zodiac Level multipliers from Singularity Mult and Count, which multiplied together gives your expected level.
+Unlocked at 32 Singularities. An advanced version of Astrology; you get a Singular Zodiac when Singularizing with 1e1000 Atoms or more. Zodiacs must be placed in their matching House on the circle. Each spot is numbered with roman numerals, starting with I at the west, and moving counter-clockwise. A second effect is unlocked at the Divine rarity, and a third is unlocked at Rainbow rarity. Each Singular Zodiac also has a level just like Common Zodiacs, and this level is based on the two Singular Zodiac Level multipliers from Singularity Mult and Count, which multiplied together gives your expected level.
 {| class="wikitable"
 |+Singular zodiac effects
 !House
