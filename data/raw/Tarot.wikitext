@@ -1932,7 +1932,7 @@ Each Arcan card also becomes a passive effect after completing its repective Tar
 |Refine Node 96 effect
 |-
 |The Hermit
-|Arcans Effiecieny mult
+|Arcans efficiency mult
 |
 |-
 |Wheel of Fortune
@@ -1970,6 +1970,9 @@ Each Arcan card also becomes a passive effect after completing its repective Tar
 |The Moon
 |Luck and Quality Donuts Base Effects Mult by X (per level)
 |
+|-
+|The Sun
+|Multiplies Spark Mastery Gain on Spark Spawn by xX
 |}
 
 == Artifacts ==
@@ -2245,6 +2248,8 @@ Later Tarot Challenges use a LOGPOW function for a significant penalty, but even
 When you get a level of a tarot card, for Suits, it increases the effect of it. For arcanas, it both reduces its cooldown and boosts its effect.
 
 The Tarot cards in-game are in fact accurate to real life Tarot card decks. These cards are usually used for spiritual purposes, such as fortune-telling or traditional card games.
+
+The beginning of this page was once changed to "Tarot is gay" and then reverted.No one knows why that guy that wrote this did that.
 
 Tip: If you use a (DRAW ALL CARDS) block in your macro while in the Wheel Of Fortune challenge the challenge can’t be completed.
 

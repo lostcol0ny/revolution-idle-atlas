@@ -3,7 +3,7 @@ Eternity Milestones is the 1st {{Keyword|eternity|Eternity}} tab, unlocked by re
 
 =='''Eternities'''==
 Eternity Milestones are obtained by reaching a certain number of {{Keyword|eternity|Eternities}} (Σ). These milestones unlock automation and new mechanics, modify existing mechanics, and provide boosts, as follows:
-# Have 1 Σ : Unlocks Eternity Milestones
+# Have 1 Σ : Unlocks Eternity Milestones and [[Macro Templates|Macros]]
 # Have 2 Σ : Starting from this {{Keyword|eternity|Eternity|}}, keeps all [[Automations|{{Keyword|auto|Automations}}]]
 # Have 3 Σ : Unlocks Eternity Zoo (see [[Eternity#Animals|Animals]])
 # Have 5 Σ : Buying [[Revolution|Revolutions]] (colors) no longer take away [[Revolution#Score|Score]]
@@ -16,7 +16,6 @@ Eternity Milestones are obtained by reaching a certain number of {{Keyword|etern
 # Have 100 Σ : x1.05 to [[Infinity|{{Keyword|ip|IP}}]] gain for each {{Keyword|eternity|Eternity}} (softcapped at 1,000 Σ)
 [[File:Eternity milestones.png|thumb|Eternity Milestones]]
 At 32 Σ, the player will Break Eternity ([[Achievements|{{Keyword|ach|Ach. 80}}]]), which removes the [[Infinity|{{Keyword|ip|IP}}]] limit of {{Keyword|ip|~1.79e308 IP}}. Reaching higher [[Infinity|{{Keyword|ip|IP}}]] values will reward more {{Keyword|ep|EP}} per {{Keyword|eternity|Eternity}}.
-
 
 =='''Animals'''==
 Animals Milestones are obtained based on how many Animals the player owns.

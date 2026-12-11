@@ -25,7 +25,7 @@ By default, only 1 {{Keyword|ep|EP}} and 1 {{Keyword|eternity|Eternity}} will be
 Eternity Milestones is the 1st {{Keyword|eternity|Eternity}} tab, unlocked by reaching {{Keyword|eternity|Eternity}} for the first time. This tab includes [[Eternity#Eternity_Bonuses|Eternity Bonuses]].
 
 Eternity Milestones are obtained by reaching a certain number of {{Keyword|eternity|Eternities}} (Σ). These milestones unlock automation and new mechanics, modify existing mechanics, and provide boosts, as follows:
-# Have 1 Σ : Unlocks Eternity Milestones
+# Have 1 Σ : Unlocks Eternity Milestones and [[Macro_Templates|Macros]]
 # Have 2 Σ : Starting from this {{Keyword|eternity|Eternity|}}, keeps all [[Automations|{{Keyword|auto|Automations}}]]
 # [[File:Eternity milestones.png|thumb|Eternity Milestones]]Have 3 Σ : Unlocks Eternity Zoo (see [[Eternity#Animals|Animals]])
 # Have 5 Σ : Buying [[Revolution|Revolutions]] (colors) no longer take away [[Revolution#Score|Score]]
@@ -34,7 +34,7 @@ Eternity Milestones are obtained by reaching a certain number of {{Keyword|etern
 # Have 12 Σ : Unlocks [[Automations#Autobuy_Infinity_Tree|{{Keyword|auto|Automation for Infinity Upgrades}}]]
 # Have 14 Σ : Unlocks [[Automations#Autobuy_Generators|{{Keyword|auto|Automation for Generators}}]]
 # Have 16 Σ : Unlocks [[Automations#Autobuy_Stars|{{Keyword|auto|Automation for Stars and Star/Stardust upgrades}}]] and [[Automations#Auto_Eternity|{{Keyword|auto|Auto Eternity}}]]
-# Have 32 Σ : "Breaks Eternity" ([[Infinity|{{Keyword|ip|IP}}]] is no longer limited to {{Keyword|ip|~1.79e308 IP}} [2^1024 IP])
+# Have 32 Σ : "Breaks Eternity" ([[Infinity|{{Keyword|ip|IP}}]] is no longer limited to {{Keyword|ip|~1.79e308 IP}} [2^1024 IP] during {{Keyword|eternity|Eternities}})
 # Have 100 Σ : x1.05 to [[Infinity|{{Keyword|ip|IP}}]] gain for each {{Keyword|eternity|Eternity}} (softcapped at 1,000 Σ)
 
 Once eternity is broken by reaching 32 Σ ,  reaching higher [[Infinity|{{Keyword|ip|IP}}]] values will reward more {{Keyword|ep|EP}} per {{Keyword|eternity|Eternity}}.
@@ -515,6 +515,7 @@ In the below collapsible, refer to the '''Expected Completion''' column for when
 #35 EC completions: Every 2 Supernovae gives another free level on all [[Eternity#Laboratory|{{Keyword|rp|RP}}]] upgrades
 #50 EC completions: Unlocks [[Eternity#Dilation_&_Dilation_Tree|{{Keyword|dtp|Dilation Tree}}]]
 #60 EC completions: 2x more Magnet Chance
+
 =='''Supernova'''==
 Supernova is the fifth {{Keyword|eternity|Eternity}} tab, unlocked by reaching [[Eternity#Eternity_Challenges_Milestones|Eternity Challenges Milestone]] 3 (8 {{Keyword|eternity|EC}} completions).
 

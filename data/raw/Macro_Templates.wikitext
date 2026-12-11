@@ -169,3 +169,4 @@ WaitUntil (EP == 0.00)
 
 3) If you want to farm (a) specific zodiac(s), you can either configure auto unity to only pick the zodiacs you want, or you can configure auto unity to pick highest rarity and have autosell configured to sell all zodiacs you don't want.
 [[Category:General Gameplay]]
+{{Guide_navbox}}

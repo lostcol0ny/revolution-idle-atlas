@@ -20,6 +20,8 @@ Each {{Keyword|ach|completed achievement}} grants a multiplier bonus and most ac
 
 === {{Keyword|ach|Achievements List}} ===
 
+'''<big>Important note: The following is a quick summary for each Achievement. For a detailed guide see [[Guide:Achievements|Achievements]]</big>'''
+
 {| class="wikitable left mw-collapsible" style="width: 80%; font-size: 1rem"
 |colspan="3" style="text-align:center;"|'''{{Keyword|ach|Achievements List}}'''
 |-

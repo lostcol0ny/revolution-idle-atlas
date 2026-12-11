@@ -90,7 +90,24 @@ This Loadout is slightly weaker but quicker to setup.{{Zodiac Loadout|sun=Pisc|m
 {{Zodiac Loadout|sun=Pisc|merc=Pisc|venus=Pisc|moon=Pisc|mars=Pisc|jupiter=Pisc|saturn=Pisc|uranus=Pisc|nept=Pisc|pluto=Pisc|chiron=Pisc|fortune=Pisc}}
 
 == Singularity tab ==
-Same as before but water can be :{{Zodiac Loadout|sun=Canc|merc=Pisc|venus=Scorp|moon=Scorp|mars=Scorp|jupiter=Scorp|saturn=Canc|uranus=Canc|nept=Pisc|pluto=Pisc|chiron=Pisc|fortune=Pisc}}
+Same as before but water can be:{{Zodiac Loadout|sun=Canc|merc=Pisc|venus=Scorp|moon=Scorp|mars=Scorp|jupiter=Scorp|saturn=Canc|uranus=Canc|nept=Pisc|pluto=Pisc|chiron=Pisc|fortune=Pisc}}
+
+== Epsilon unlock (Yes they are strange, but they are stronger) ==
+
+* Element builds viable once Factor 3 hits ^20, these boost Factor 2
+* Earth build goes back to 12 Tau after e10m Factor 2
+* Lab automation should be set to 97% Lab 5, 3% Lab 6. Switching to full Lab 6 for Fire is a very small increase compared to a massive difference with Earth.
+
+Fire loadout:
+{{Zodiac Loadout|sun=Sagit|merc=Sagit|venus=Sagit|moon=Libra|mars=Sagit|jupiter=Sagit|saturn=Leo|uranus=Sagit|nept=Sagit|pluto=Aries|chiron=Sagit|fortune=Sagit}}
+Earth loadout:
+{{Zodiac Loadout|sun=Libra|merc=Libra|venus=Libra|moon=Libra|mars=Libra|jupiter=Libra|saturn=Libra|uranus=Libra|nept=Libra|pluto=Libra|chiron=Libra|fortune=Libra}}
+Wind loadout:
+{{Zodiac Loadout|sun=Sagit|merc=Gem|venus=Gem|moon=Gem|mars=Gem|jupiter=Gem|saturn=Gem|uranus=Gem|nept=Gem|pluto=Sagit|chiron=Gem|fortune=Gem}}
+Water loadout:
+{{Zodiac Loadout|sun=Scorp|merc=Scorp|venus=Scorp|moon=Scorp|mars=Scorp|jupiter=Scorp|saturn=Canc|uranus=Canc|nept=Canc|pluto=Pisc|chiron=Pisc|fortune=Scorp}}
+Luck loadout:
+{{Zodiac Loadout|sun=Tau|merc=Tau|venus=Tau|moon=Tau|mars=Tau|jupiter=Tau|saturn=Tau|uranus=Tau|nept=Tau|pluto=Tau|chiron=Tau|fortune=Tau}}
 
 == See Also ==
 * [[Zodiacs]]

@@ -1093,7 +1093,7 @@
       "effects": [
         {
           "text": "Adds a buff in the beginning that boosts atoms gain",
-          "per_level": "+^(?)",
+          "per_level": "+^0.01(?)",
           "op": "exp"
         }
       ],
@@ -1109,7 +1109,7 @@
       "effects": [
         {
           "text": "Empowers your luck",
-          "per_level": "+^(?)",
+          "per_level": "+^0.004(?)",
           "op": "exp"
         }
       ],
@@ -1141,7 +1141,7 @@
       "effects": [
         {
           "text": "Multiplies the base of Alpha and Beta Generators",
-          "per_level": "+22(?)",
+          "per_level": "+(?)",
           "op": "add"
         }
       ],
@@ -2702,7 +2702,7 @@
       "description": "Max PlP now boosts sacrifice dust gain",
       "effects": [
         {
-          "text": "Max PIP now boosts sacrifice dust gain (x???)"
+          "text": "Max PIP now boosts sacrifice dust gain (x(Max PIP))"
         }
       ],
       "id": "refine-node-108",
@@ -2940,7 +2940,7 @@
       "description": "Adds Refine Node 125 as a Singularity Mult factor",
       "effects": [
         {
-          "text": "Adds Refine Node 125 as a Singularity Mult Factor"
+          "text": "Adds Refine Node 125 as a Singularity Mult Factor (+x0.004 per level, max x1.1)"
         }
       ],
       "id": "refine-node-125",
@@ -3010,7 +3010,7 @@
       "description": "Multiplies Refine Node 125 Effect by a multiplier",
       "effects": [
         {
-          "text": "Multiples Refine Node 125 Effect by x?"
+          "text": "Multiples Refine Node 125 Effect by (+x0.005 per level, max x1.1)"
         }
       ],
       "id": "refine-node-130",
@@ -3206,7 +3206,7 @@
       "description": "Particle Rank boosts gold: an exponent (an amount per rank)",
       "effects": [
         {
-          "text": "Particle Rank boosts gold: ^X (+0.01 per rank)"
+          "text": "Particle Rank boosts gold: ^X ((+0.01 in first level, after +0.002 per level, max +0.02) per rank)"
         }
       ],
       "id": "refine-node-144",
@@ -3892,7 +3892,7 @@
       "description": "Delta Particle Prestige resets nothing and is automatically performed every frame",
       "effects": [
         {
-          "text": "???"
+          "text": "Delta Particle Prestige resets nothing and is automatically performed every frame"
         }
       ],
       "id": "refine-node-193",
@@ -3906,7 +3906,7 @@
       "description": "Refine Node 186 effect is better based on your Spark Luck ^ 0.5 : a multiplier",
       "effects": [
         {
-          "text": "???"
+          "text": "Refine Node 186 effect is better based on your Spark Luck ^0.5 (xX)"
         }
       ],
       "id": "refine-node-194",
@@ -3920,7 +3920,7 @@
       "description": "Increases total sparks you can equip by 1. Allows you to start Sun Tarot Challenge",
       "effects": [
         {
-          "text": "???"
+          "text": "Increase the total number of sparks you can equip by 1. Allows you to start Sun Tarot challenge"
         }
       ],
       "id": "refine-node-195",
@@ -3934,7 +3934,7 @@
       "description": "Multiplies Spark Mastery Gain on Spark Spawn by a multiplier",
       "effects": [
         {
-          "text": "Multiplies Spark Mastery Gain on Spark Spawn by xX"
+          "text": "Multiplies Spark Mastery Gain on Spark Spawn by x(2^Level)"
         }
       ],
       "id": "refine-node-196",
@@ -3948,7 +3948,7 @@
       "description": "Multiplies Singular Tree Node A14 Efficiency by a multiplier",
       "effects": [
         {
-          "text": "???"
+          "text": "Multiplies Epsilon Tree Node A14 Efficiency by x1.25"
         }
       ],
       "id": "refine-node-197",
@@ -3962,7 +3962,7 @@
       "description": "Multiplies Singular Tree Node A16 Efficiency by a multiplier",
       "effects": [
         {
-          "text": "???"
+          "text": "Multiplies Epsilon Tree Node A16 Efficiency by x1.25"
         }
       ],
       "id": "refine-node-198",
@@ -3976,7 +3976,7 @@
       "description": "Increases total sparks you can equip by 1.",
       "effects": [
         {
-          "text": "???"
+          "text": "Increases total sparks you can equip by 1."
         }
       ],
       "id": "refine-node-199",
@@ -3990,7 +3990,7 @@
       "description": "Multiplies Mastery Gain on Spark Destroy by a multiplier",
       "effects": [
         {
-          "text": "Multiplies Mastery Gain on Spark Destroy by xX"
+          "text": "Multiplies Mastery Gain on Spark Destroy by x(1.5^Level)"
         }
       ],
       "id": "refine-node-200",
@@ -20390,7 +20390,7 @@
     {
       "confidence": "provisional",
       "from": "refine-node-130",
-      "note": "Multiples Refine Node 125 Effect by x?",
+      "note": "Multiples Refine Node 125 Effect by (+x0.005 per level, max x1.1)",
       "rel": "boosts",
       "source": "wiki:Minerals/Refine_Tree",
       "to": "refine-node-125"
@@ -21217,6 +21217,75 @@
     },
     {
       "confidence": "documented",
+      "from": "refine-node-192",
+      "rel": "requires",
+      "source": "wiki:Minerals/Refine_Tree",
+      "to": "refine-node-193"
+    },
+    {
+      "confidence": "uncertain",
+      "from": "refine-node-193",
+      "note": "Delta Particle Prestige resets nothing and is automatically performed every frame",
+      "rel": "boosts",
+      "source": "wiki:Minerals/Refine_Tree",
+      "to": "particles-delta"
+    },
+    {
+      "confidence": "documented",
+      "from": "refine-node-192",
+      "rel": "requires",
+      "source": "wiki:Minerals/Refine_Tree",
+      "to": "refine-node-194"
+    },
+    {
+      "confidence": "provisional",
+      "from": "refine-node-194",
+      "note": "Refine Node 186 effect is better based on your Spark Luck ^0.5 (xX)",
+      "rel": "boosts",
+      "source": "wiki:Minerals/Refine_Tree",
+      "to": "refine-node-186"
+    },
+    {
+      "confidence": "uncertain",
+      "from": "spark-luck",
+      "note": "Refine Node 186 effect is better based on your Spark Luck ^0.5 (xX)",
+      "rel": "boosts",
+      "source": "wiki:Minerals/Refine_Tree",
+      "to": "refine-node-194"
+    },
+    {
+      "confidence": "documented",
+      "from": "refine-node-194",
+      "rel": "requires",
+      "source": "wiki:Minerals/Refine_Tree",
+      "to": "refine-node-195"
+    },
+    {
+      "confidence": "uncertain",
+      "from": "refine-node-195",
+      "note": "Increase the total number of sparks you can equip by 1. Allows you to start Sun Tarot challenge",
+      "rel": "boosts",
+      "source": "wiki:Minerals/Refine_Tree",
+      "to": "particles-sparks"
+    },
+    {
+      "confidence": "uncertain",
+      "from": "refine-node-195",
+      "note": "Increase the total number of sparks you can equip by 1. Allows you to start Sun Tarot challenge",
+      "rel": "boosts",
+      "source": "wiki:Minerals/Refine_Tree",
+      "to": "planet-sun"
+    },
+    {
+      "confidence": "uncertain",
+      "from": "refine-node-195",
+      "note": "Increase the total number of sparks you can equip by 1. Allows you to start Sun Tarot challenge",
+      "rel": "boosts",
+      "source": "wiki:Minerals/Refine_Tree",
+      "to": "tarot"
+    },
+    {
+      "confidence": "documented",
       "from": "refine-node-185",
       "rel": "requires",
       "source": "wiki:Minerals/Refine_Tree",
@@ -21229,6 +21298,51 @@
       "rel": "boosts",
       "source": "wiki:Minerals/Refine_Tree",
       "to": "spark-mastery"
+    },
+    {
+      "confidence": "documented",
+      "from": "refine-node-194",
+      "rel": "requires",
+      "source": "wiki:Minerals/Refine_Tree",
+      "to": "refine-node-197"
+    },
+    {
+      "confidence": "uncertain",
+      "from": "refine-node-197",
+      "note": "Multiplies Epsilon Tree Node A14 Efficiency by x1.25",
+      "rel": "boosts",
+      "source": "wiki:Minerals/Refine_Tree",
+      "to": "epsilon-tree"
+    },
+    {
+      "confidence": "documented",
+      "from": "refine-node-191",
+      "rel": "requires",
+      "source": "wiki:Minerals/Refine_Tree",
+      "to": "refine-node-198"
+    },
+    {
+      "confidence": "uncertain",
+      "from": "refine-node-198",
+      "note": "Multiplies Epsilon Tree Node A16 Efficiency by x1.25",
+      "rel": "boosts",
+      "source": "wiki:Minerals/Refine_Tree",
+      "to": "epsilon-tree"
+    },
+    {
+      "confidence": "documented",
+      "from": "refine-node-191",
+      "rel": "requires",
+      "source": "wiki:Minerals/Refine_Tree",
+      "to": "refine-node-199"
+    },
+    {
+      "confidence": "uncertain",
+      "from": "refine-node-199",
+      "note": "Increases total sparks you can equip by 1.",
+      "rel": "boosts",
+      "source": "wiki:Minerals/Refine_Tree",
+      "to": "particles-sparks"
     },
     {
       "confidence": "documented",
