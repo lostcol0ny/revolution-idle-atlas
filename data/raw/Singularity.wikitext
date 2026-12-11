@@ -31,7 +31,7 @@ At various atom thresholds you will gain a buff or penalty. These buffs/penaltie
 |1,000,000
 |^1
 |Atoms Gain
-|Unlocked and improved with Relic 69
+|Unlocked and improved with Relic 69, achievement 680 reduces threshold to 1
 |-
 |PENALTY
 |1e10
@@ -43,7 +43,7 @@ At various atom thresholds you will gain a buff or penalty. These buffs/penaltie
 |1e32
 |^1.05
 |Sacrifice Dust Gain
-|
+|Achievement 680 reduces threshold to 1
 |-
 |PENALTY
 |1e50
@@ -55,7 +55,7 @@ At various atom thresholds you will gain a buff or penalty. These buffs/penaltie
 |1e128
 |^1.01
 |Sacrifice Dust Gain
-|
+|Achievement 680 reduces threshold to 1
 |-
 |PENALTY
 |1.40e154
@@ -67,7 +67,7 @@ At various atom thresholds you will gain a buff or penalty. These buffs/penaltie
 |1e200
 |x10
 |Spread Power
-|
+|Achievement 680 reduces threshold to 1
 |-
 |PENALTY
 |1.6e256
@@ -85,7 +85,7 @@ At various atom thresholds you will gain a buff or penalty. These buffs/penaltie
 |1e400
 |^1.03
 |Sacrifice Dust Gain
-|
+|Achievement 680 reduces threshold to 1
 |-
 |PENALTY
 |1e500
@@ -97,11 +97,11 @@ At various atom thresholds you will gain a buff or penalty. These buffs/penaltie
 |1.00e600
 |^1.01
 |Spread Power
-|
+|Achievement 680 reduces threshold to 1
 |-
 |PENALTY
 |1.00e1000
-|^0.014
+|^0.033
 |Atoms Gain
 |Weakened with Singularity Tree Node 6.2
 |-
@@ -113,21 +113,39 @@ At various atom thresholds you will gain a buff or penalty. These buffs/penaltie
 |-
 |PENALTY
 |1.00e3000
-|^0.333
+|^0.667
 |Atoms Gain
 |
 |-
 |PENALTY
 |1.00e5000
+|^0.5
+|Atoms Gain
+|Weakened with RN156
+|-
+|PENALTY
+|1.00e10,000
+|^0.02
+|Atoms Gain
+|Weakened with RN157 and Blue Spark
+|-
+|PENALTY
+|1.00e25,000
+|^0.1
+|Atoms Gain
+|
+|-
+|PENALTY
+|1.00e50,000
 |^0.2
 |Atoms Gain
 |
 |-
 |PENALTY
-|1.00e10000
+|e100,000
 |^0.1
 |Atoms Gain
-|Seems to prevent post-endgame progression
+|
 |}*Values stated to be unmodifiable may be modifiable later in progression
 
 == Singularity Mult Gain Factors ==
@@ -169,12 +187,28 @@ Whenever you Singularize you will gain a bonus to Singularity Mult which determi
 |-
 |Completed Swords Tarot Challenges
 | rowspan="4" |Respective King Tarot Challenge completion
+(Also modified by Refine Node 168)
 |-
 |Completed Wands Tarot Challenges
 |-
 |Completed Pentacles Challenges
 |-
 |Completed Cups Challenges
+|-
+|Particle Rank
+|Rank 3
+|-
+|Particle Tier
+|Tier 5
+|-
+|Particle Tetr
+|Tetr 8
+|-
+|Particle Pent
+|Pent 5
+|-
+|Spark Mastery
+|Refine Node 181
 |}
 
 == Milestones ==
@@ -354,10 +388,10 @@ Singularities, Atom amount, and your Singularity Multiplier will begin providing
 You start with 4 total effects, but you can unlock more through various means.(mainly Refine Nodes,only 3 are exceptions)
 {| class="wikitable"
 |+Effects List
-! colspan="2" |Singularity Count Effects
-|-
 !Effect
 !Unlock Condition 
+|-
+! colspan="2" |Singularity Count Effects
 |-
 |Gold Gain ^
 |Have Effects unlocked
@@ -377,6 +411,9 @@ You start with 4 total effects, but you can unlock more through various means.(m
 |RfP Gain
 |RN134
 |-
+|Mastery Gain on Spark Spawn
+|Singularity 128 Milestone
+|-
 ! colspan="2" |Atom Effects
 |-
 |Golden Resources Gain
@@ -386,6 +423,12 @@ You start with 4 total effects, but you can unlock more through various means.(m
 |-
 |Luck
 |1e2700 Atom Milestone
+|-
+|Particle Generator Base (Max Atoms)
+|1e6000 Atom Milestone
+|-
+|Refine Points (Max Atoms)
+|1e10,000 Atom Milestone
 |-
 ! colspan="2" |Singularity Multiplier Effects
 |-
@@ -400,6 +443,12 @@ You start with 4 total effects, but you can unlock more through various means.(m
 |-
 |Luck
 |RN135
+|-
+|Alpha and Beta Generators Base
+|Refine Node 146
+|-
+|All Generators Base
+|Refine Node 155
 |}
 ''For effect scaling formulas, see below.''
 
@@ -482,7 +531,7 @@ Unlocked at 5 Singularities. Each individual tree node can be levelled up multip
 
 == Houses ==
 [[File:Screenshot 2026-08-11 103128.png|thumb|The Houses tab]]
-Unlocked at 32 Singularities. An advanced version of Astrology; you get a Singular Zodiac when Singularizing with 1e1000 Atoms or more. Zodiacs must be placed in their matching House on the circle. Each spot is numbered with roman numerals, starting with I at the west, and moving counter-clockwise. A second effect is unlocked at the Divine rarity, and a third is unlocked at Rainbow rarity (inaccessible as of writing). Each Singular Zodiac also has a level just like Common Zodiacs, and this level is based on the two Singular Zodiac Level multipliers from Singularity Mult and Count, which multiplied together gives your expected level.
+Unlocked at 32 Singularities. An advanced version of Astrology; you get a Singular Zodiac when Singularizing with 1e1000 Atoms or more. Zodiacs must be placed in their matching House on the circle. Each spot is numbered with roman numerals, starting with I at the west, and moving counter-clockwise. A second effect is unlocked at the Divine rarity, and a third is unlocked at Rainbow rarity. Each Singular Zodiac also has a level just like Common Zodiacs, and this level is based on the two Singular Zodiac Level multipliers from Singularity Mult and Count, which multiplied together gives your expected level.
 {| class="wikitable"
 |+Singular zodiac effects
 !House

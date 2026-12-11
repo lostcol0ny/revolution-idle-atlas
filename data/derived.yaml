@@ -198,7 +198,7 @@ nodes:
     per_level: ^^0.999
     op: exp
 - id: relic-20
-  name: Magestic Halberd
+  name: Majestic Halberd
   system: relics
   kind: relic
   wiki: Relics
@@ -218,7 +218,7 @@ nodes:
     per_level: +0.01 (+0.001 after level 100)
     op: add
 - id: relic-22
-  name: Nice easel
+  name: Nice Easel
   system: relics
   kind: relic
   wiki: Relics
@@ -695,7 +695,7 @@ nodes:
   confidence: documented
   effects:
   - text: Adds a buff in the beginning that boosts atoms gain
-    per_level: +^(?)
+    per_level: +^0.01(?)
     op: exp
 - id: relic-70
   name: Singular Spectrogram
@@ -705,7 +705,7 @@ nodes:
   confidence: documented
   effects:
   - text: Empowers your luck
-    per_level: +^(?)
+    per_level: +^0.004(?)
     op: exp
 - id: relic-71
   name: Dangerous Owl
@@ -725,7 +725,7 @@ nodes:
   confidence: documented
   effects:
   - text: Multiplies the base of Alpha and Beta Generators
-    per_level: +22(?)
+    per_level: +(?)
     op: add
 - id: relic-73
   name: Stalking Statue
@@ -1629,7 +1629,7 @@ nodes:
   wiki: Minerals/Refine_Tree
   confidence: documented
   effects:
-  - text: Max PIP now boosts sacrifice dust gain (x???)
+  - text: Max PIP now boosts sacrifice dust gain (x(Max PIP))
 - id: refine-node-109
   name: Refine Node 109
   system: refine-tree
@@ -1765,7 +1765,7 @@ nodes:
   wiki: Minerals/Refine_Tree
   confidence: documented
   effects:
-  - text: Adds Refine Node 125 as a Singularity Mult Factor
+  - text: Adds Refine Node 125 as a Singularity Mult Factor (+x0.004 per level, max x1.1)
 - id: refine-node-126
   name: Refine Node 126
   system: refine-tree
@@ -1805,7 +1805,7 @@ nodes:
   wiki: Minerals/Refine_Tree
   confidence: documented
   effects:
-  - text: Multiples Refine Node 125 Effect by x?
+  - text: Multiples Refine Node 125 Effect by (+x0.005 per level, max x1.1)
 - id: refine-node-131
   name: Refine Node 131
   system: refine-tree
@@ -1917,7 +1917,8 @@ nodes:
   wiki: Minerals/Refine_Tree
   confidence: documented
   effects:
-  - text: 'Particle Rank boosts gold: ^X (+0.01 per rank)'
+  - text: 'Particle Rank boosts gold: ^X ((+0.01 in first level, after +0.002 per level, max +0.02) per
+      rank)'
 - id: refine-node-145
   name: Refine Node 145
   system: refine-tree
@@ -2315,7 +2316,7 @@ nodes:
   wiki: Minerals/Refine_Tree
   confidence: documented
   effects:
-  - text: ???
+  - text: Delta Particle Prestige resets nothing and is automatically performed every frame
 - id: refine-node-194
   name: Refine Node 194
   system: refine-tree
@@ -2323,7 +2324,7 @@ nodes:
   wiki: Minerals/Refine_Tree
   confidence: documented
   effects:
-  - text: ???
+  - text: Refine Node 186 effect is better based on your Spark Luck ^0.5 (xX)
 - id: refine-node-195
   name: Refine Node 195
   system: refine-tree
@@ -2331,7 +2332,7 @@ nodes:
   wiki: Minerals/Refine_Tree
   confidence: documented
   effects:
-  - text: ???
+  - text: Increase the total number of sparks you can equip by 1. Allows you to start Sun Tarot challenge
 - id: refine-node-196
   name: Refine Node 196
   system: refine-tree
@@ -2339,7 +2340,7 @@ nodes:
   wiki: Minerals/Refine_Tree
   confidence: documented
   effects:
-  - text: Multiplies Spark Mastery Gain on Spark Spawn by xX
+  - text: Multiplies Spark Mastery Gain on Spark Spawn by x(2^Level)
 - id: refine-node-197
   name: Refine Node 197
   system: refine-tree
@@ -2347,7 +2348,7 @@ nodes:
   wiki: Minerals/Refine_Tree
   confidence: documented
   effects:
-  - text: ???
+  - text: Multiplies Epsilon Tree Node A14 Efficiency by x1.25
 - id: refine-node-198
   name: Refine Node 198
   system: refine-tree
@@ -2355,7 +2356,7 @@ nodes:
   wiki: Minerals/Refine_Tree
   confidence: documented
   effects:
-  - text: ???
+  - text: Multiplies Epsilon Tree Node A16 Efficiency by x1.25
 - id: refine-node-199
   name: Refine Node 199
   system: refine-tree
@@ -2363,7 +2364,7 @@ nodes:
   wiki: Minerals/Refine_Tree
   confidence: documented
   effects:
-  - text: ???
+  - text: Increases total sparks you can equip by 1.
 - id: refine-node-200
   name: Refine Node 200
   system: refine-tree
@@ -2371,7 +2372,7 @@ nodes:
   wiki: Minerals/Refine_Tree
   confidence: documented
   effects:
-  - text: Multiplies Mastery Gain on Spark Destroy by xX
+  - text: Multiplies Mastery Gain on Spark Destroy by x(1.5^Level)
 - id: tarot-ace-of-swords
   name: Ace of Swords
   system: tarot
@@ -7994,7 +7995,7 @@ edges:
 - from: refine-node-108
   to: sacrifice-dust
   rel: boosts
-  note: Max PIP now boosts sacrifice dust gain (x???)
+  note: Max PIP now boosts sacrifice dust gain (x(Max PIP))
   source: wiki:Minerals/Refine_Tree
   confidence: uncertain
 - from: refine-node-107
@@ -8171,7 +8172,7 @@ edges:
 - from: refine-node-125
   to: singularity-mult
   rel: boosts
-  note: Adds Refine Node 125 as a Singularity Mult Factor
+  note: Adds Refine Node 125 as a Singularity Mult Factor (+x0.004 per level, max x1.1)
   source: wiki:Minerals/Refine_Tree
   confidence: uncertain
 - from: refine-node-125
@@ -8242,7 +8243,7 @@ edges:
 - from: refine-node-130
   to: refine-node-125
   rel: boosts
-  note: Multiples Refine Node 125 Effect by x?
+  note: Multiples Refine Node 125 Effect by (+x0.005 per level, max x1.1)
   source: wiki:Minerals/Refine_Tree
   confidence: provisional
 - from: refine-node-130
@@ -8424,13 +8425,15 @@ edges:
 - from: particles-rank
   to: refine-node-144
   rel: boosts
-  note: 'Particle Rank boosts gold: ^X (+0.01 per rank)'
+  note: 'Particle Rank boosts gold: ^X ((+0.01 in first level, after +0.002 per level, max +0.02) per
+    rank)'
   source: wiki:Minerals/Refine_Tree
   confidence: uncertain
 - from: refine-node-144
   to: gold
   rel: boosts
-  note: 'Particle Rank boosts gold: ^X (+0.01 per rank)'
+  note: 'Particle Rank boosts gold: ^X ((+0.01 in first level, after +0.002 per level, max +0.02) per
+    rank)'
   source: wiki:Minerals/Refine_Tree
   confidence: uncertain
 - from: refine-node-13
@@ -8959,6 +8962,57 @@ edges:
     Points, capped at x10)
   source: wiki:Minerals/Refine_Tree
   confidence: uncertain
+- from: refine-node-192
+  to: refine-node-193
+  rel: requires
+  source: wiki:Minerals/Refine_Tree
+  confidence: documented
+- from: refine-node-193
+  to: particles-delta
+  rel: boosts
+  note: Delta Particle Prestige resets nothing and is automatically performed every frame
+  source: wiki:Minerals/Refine_Tree
+  confidence: uncertain
+- from: refine-node-192
+  to: refine-node-194
+  rel: requires
+  source: wiki:Minerals/Refine_Tree
+  confidence: documented
+- from: refine-node-194
+  to: refine-node-186
+  rel: boosts
+  note: Refine Node 186 effect is better based on your Spark Luck ^0.5 (xX)
+  source: wiki:Minerals/Refine_Tree
+  confidence: provisional
+- from: spark-luck
+  to: refine-node-194
+  rel: boosts
+  note: Refine Node 186 effect is better based on your Spark Luck ^0.5 (xX)
+  source: wiki:Minerals/Refine_Tree
+  confidence: uncertain
+- from: refine-node-194
+  to: refine-node-195
+  rel: requires
+  source: wiki:Minerals/Refine_Tree
+  confidence: documented
+- from: refine-node-195
+  to: particles-sparks
+  rel: boosts
+  note: Increase the total number of sparks you can equip by 1. Allows you to start Sun Tarot challenge
+  source: wiki:Minerals/Refine_Tree
+  confidence: uncertain
+- from: refine-node-195
+  to: planet-sun
+  rel: boosts
+  note: Increase the total number of sparks you can equip by 1. Allows you to start Sun Tarot challenge
+  source: wiki:Minerals/Refine_Tree
+  confidence: uncertain
+- from: refine-node-195
+  to: tarot
+  rel: boosts
+  note: Increase the total number of sparks you can equip by 1. Allows you to start Sun Tarot challenge
+  source: wiki:Minerals/Refine_Tree
+  confidence: uncertain
 - from: refine-node-185
   to: refine-node-196
   rel: requires
@@ -8967,7 +9021,40 @@ edges:
 - from: refine-node-196
   to: spark-mastery
   rel: boosts
-  note: Multiplies Spark Mastery Gain on Spark Spawn by xX
+  note: Multiplies Spark Mastery Gain on Spark Spawn by x(2^Level)
+  source: wiki:Minerals/Refine_Tree
+  confidence: uncertain
+- from: refine-node-194
+  to: refine-node-197
+  rel: requires
+  source: wiki:Minerals/Refine_Tree
+  confidence: documented
+- from: refine-node-197
+  to: epsilon-tree
+  rel: boosts
+  note: Multiplies Epsilon Tree Node A14 Efficiency by x1.25
+  source: wiki:Minerals/Refine_Tree
+  confidence: uncertain
+- from: refine-node-191
+  to: refine-node-198
+  rel: requires
+  source: wiki:Minerals/Refine_Tree
+  confidence: documented
+- from: refine-node-198
+  to: epsilon-tree
+  rel: boosts
+  note: Multiplies Epsilon Tree Node A16 Efficiency by x1.25
+  source: wiki:Minerals/Refine_Tree
+  confidence: uncertain
+- from: refine-node-191
+  to: refine-node-199
+  rel: requires
+  source: wiki:Minerals/Refine_Tree
+  confidence: documented
+- from: refine-node-199
+  to: particles-sparks
+  rel: boosts
+  note: Increases total sparks you can equip by 1.
   source: wiki:Minerals/Refine_Tree
   confidence: uncertain
 - from: refine-node-184
@@ -8978,7 +9065,7 @@ edges:
 - from: refine-node-200
   to: spark-mastery
   rel: boosts
-  note: Multiplies Mastery Gain on Spark Destroy by xX
+  note: Multiplies Mastery Gain on Spark Destroy by x(1.5^Level)
   source: wiki:Minerals/Refine_Tree
   confidence: uncertain
 - from: tarot-ace-of-swords

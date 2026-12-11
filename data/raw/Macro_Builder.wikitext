@@ -103,7 +103,7 @@ Currently, there are a total of 30 blocks available, separated into categories: 
 |Free
 |[[File:Waituntil.png|center|64x64px]]
 |-
-| rowspan="24" |In-Game Events Blocks
+| rowspan="34" |In-Game Events Blocks
 |Prestige
 |Prestiges.
 |Free
@@ -197,6 +197,46 @@ Resets: VP, normal Minerals, Mineral Upgrades, and Merge Level.
 |[[Achievements|{{Keyword|ach|Ach. #423|}}]]
 |
 |-
+|Flush Special Minerals
+|
+|[[Achievements|{{Keyword|ach|Ach. #492|}}]]
+|
+|-
+|Enter Tarot Challenge
+|
+|[[Achievements|{{Keyword|ach|Ach. #520|}}]]
+|
+|-
+|Exit Tarot Challenge
+|
+|[[Achievements|{{Keyword|ach|Ach. #520|}}]]
+|
+|-
+|Enter Plague Stage
+|
+|[[Achievements|{{Keyword|ach|Ach. #550|}}]]
+|
+|-
+|Exit Plague Stage
+|
+|[[Achievements|{{Keyword|ach|Ach. #550|}}]]
+|
+|-
+|Craft ER
+|
+|[[Achievements|{{Keyword|ach|Ach. #563|}}]]
+|
+|-
+|Singularize
+|
+|[[Achievements|{{Keyword|ach|Ach. #640|}}]]
+|
+|-
+|Buy Singularity Tree Node
+|
+|[[Achievements|{{Keyword|ach|Ach. #646|}}]]
+|
+|-
 |Redirection*
 |Switches the view to a menu of your choice. Will fail if the menu isn't unlocked yet.
 |[[Soul Shop|{{keyword|soul|4500}}]] {{icon|soul_icon}}
@@ -221,6 +261,16 @@ Resets: VP, normal Minerals, Mineral Upgrades, and Merge Level.
 |Switches the currently applied skin.
 |[[Soul Shop|{{keyword|soul|3000}}]] {{icon|soul_icon}}
 |[[File:Skin.png|center|64x64px]]
+|-
+|Delete Spark
+|
+|[[Achievements|{{Keyword|ach|Ach. #746|}}]]
+|
+|-
+|Spawn Spark
+|
+|[[Achievements|{{Keyword|ach|Ach. #737|}}]]
+|
 |-
 | rowspan="2" |Notifications
 |Alert Message*
