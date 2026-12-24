@@ -45,7 +45,7 @@ Main page: ''[[Trials]]'' <br>Trials are the Unity version of eternity challenge
 
 
 == Relics ==
-Main page: ''[[Relics]]'' <br>Relics are powerful artifacts that provide various bonuses across different game stages. Relics are purchased using Gold earned from Attack runs. As of update V1.068, there are a total of 7'''0''' unique relics, each unlocking at specific Attack levels.
+Main page: ''[[Relics]]'' <br>Relics are powerful artifacts that provide various bonuses across different game stages. Relics are purchased using Gold earned from Attack runs. As of update V1.068, there are a total of 7'''5''' unique relics, each unlocking at specific Attack levels.
 [[File:Relics tab.png|none|thumb|The Relics tab]]
 
 == Attacks ==
@@ -134,10 +134,15 @@ Unlocked at 5 Singularities, the Tree allows you to purchase upgrades out of an 
 Houses are unlocked at 32 Singularities, and it functions like an advanced version of Astrology. However, each Zodiac can only be placed in its matching House, and they can only be obtained by performing a Singularity with more than 1e1000 Atoms. Each of these zodiacs provide unique buffs to many aspects of your progression.
 
 == Particles ==
-The particles are a Unity tab added in 1.80 (or 1.080 as the game calls it).
+Main Page: [[Particles]]
+
+The particles are a Unity tab added in 1.80 (or 1.080 as the game calls it). It is unlocked after buying Refine Node 137 for 1e7200 RfP.
 
 ==== Resources ====
-There are five new resources: Alpha, Beta, Gamma, Delta, and Epsilon all in which can be in four different grades.
+There are five new resources: Alpha, Beta, Gamma, Delta, and Epsilon all in which can be in four different grades. Increase Grades with Alpha and other Grade stats to gain powerful bonuses.
+
+==== Particle Prestige ====
+Prestige a particle resource, its upgrades, and all previous particles to boost production of the next one.
 
 ==== Sparks ====
 Spend Epsilon to create Sparks in 10 colors and 14 rarities, from F to Star.
@@ -145,7 +150,7 @@ Spend Epsilon to create Sparks in 10 colors and 14 rarities, from F to Star.
 Equip Sparks to increase Epsilon production and benefit from their unique color effects.
 
 ==== Epsilon Tree ====
-like the dilation tree, you can use Epsilon to buy Epsilon Tree points (ETp) and put them in 31 different nodes to make your particles stronger
+Similar to the dilation tree, you can use Epsilon to buy Epsilon Tree points (ETP) and allocate them in 31 different nodes to make your Sparks stronger.
 
 == Trivia ==
 
