@@ -20,6 +20,8 @@ Each {{Keyword|ach|completed achievement}} grants a multiplier bonus and most ac
 
 === {{Keyword|ach|Achievements List}} ===
 
+'''<big>Important note: The following is a quick summary for each Achievement. For a detailed guide see [[Guide:Achievements|Achievements]]</big>'''
+
 {| class="wikitable left mw-collapsible" style="width: 80%; font-size: 1rem"
 |colspan="3" style="text-align:center;"|'''{{Keyword|ach|Achievements List}}'''
 |-
@@ -1925,7 +1927,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 | icon = Ach 270.png
 | name = Refinery Empire
 | description = Perform refine prestige
-| reward = {{keyword|bonus|+20 slot(s) to Zodiac Inventory Slots}}<!--not sure if we can replicate the gradient font color used in game? Change if we have a better solution. -Angel !--><br>1.01x to relics efficiency
+| reward = {{keyword|achievements|+20 slot(s) to Zodiac Inventory Slots}} <br>1.01x to relics efficiency
 | reward_type = achievement
 }}
 |-
@@ -2967,7 +2969,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 | icon = Ach 397.png
 | name = Super Tarot 64
 | description = Have 64+ Different Cards
-| reward = Now you can draw 100 cards (at) once <!-- at is missing in game description - smilic -->
+| reward = Now you can draw 100 cards at once 
 | reward_type = achievement
 | reward_icon = 
 }}
@@ -5289,7 +5291,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 }}
 |-
 {{Achievement/NormalRowItem
-| icon = 
+| icon =Normal achievement 676.jpeg
 | name =Cursed Prophecy 
 | description =Sacrifice Relic 68 
 | reward =+350 
@@ -5297,7 +5299,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 | reward_icon =y
 }}
 {{Achievement/NormalRowItem
-| icon = 
+| icon = ach677.jpeg
 | name =Fortune Overflow 
 | description =Reach 1.80e308+ Total Tarot Card Levels 
 | reward =+350 
@@ -5305,7 +5307,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 | reward_icon =y
 }}
 {{Achievement/NormalRowItem
-| icon = 
+| icon = ach678.jpeg
 | name =Every Element Multiplies 
 | description =Reach a product of e10,000,000+ across all Elements 
 | reward =+15:00 
@@ -5314,7 +5316,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 }}
 |-
 {{Achievement/NormalRowItem
-| icon = 
+| icon = ach679.jpeg
 | name =Hoot, Skip and Jump 
 | description =Purchase Relic 71 
 | reward =+350 
@@ -5322,15 +5324,15 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 | reward_icon =y
 }}
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_190346.png
 | name =Small Things, Big Plans 
 | description =Unlock Particles 
-| reward ={{Keyword|achievement|All singular buffs are now at 1 atoms}} +250 
+| reward ={{Keyword|ach|All singular buffs are now at 1 atoms}} +250 
 | reward_type =souls 
 | reward_icon =y
 }}
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_190352.png
 | name =Alpha Unleashed 
 | description =Purchase the Alpha Particle Empowerer 
 | reward =+250 
@@ -5339,7 +5341,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 }}
 |-
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_190359.png
 | name =So High Five 
 | description =Reach Rank 5+ 
 | reward =+250 
@@ -5347,15 +5349,15 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 | reward_icon =y
 }}
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_190404.png
 | name =A Tier Is Born 
-| description =Reach Rank 5+ 
+| description =Reach Tier 1+
 | reward =+15:00 
 | reward_type =time flux 
 | reward_icon =y
 }}
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_190409.png
 | name =Roar, Then Hop 
 | description =Purchase Relic 72 
 | reward =+15:00 
@@ -5364,7 +5366,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 }}
 |-
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_190413.png
 | name =A Dozen Steps Up 
 | description =Reach Rank 12+ 
 | reward =+15:00 
@@ -5372,7 +5374,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 | reward_icon =y
 }}
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_190508.png
 | name =No Branch Left Behind 
 | description =Ascend all Singluarity Tree Nodes to ascension 10+ 
 | reward =+15:00 
@@ -5380,7 +5382,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 | reward_icon =y
 }}
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_190513.png
 | name =A Million Betas 
 | description =Reach 1,000,000+ Beta Particles 
 | reward =+300 
@@ -5389,7 +5391,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 }}
 |-
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_190517.png
 | name =A Refined Taste 
 | description =Purchase Refine Node 145 
 | reward =+350 
@@ -5397,7 +5399,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 | reward_icon =y
 }}
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_190521.png
 | name =Under the Cosmic Weather 
 | description =Reach 1.00e25+ Infected in the universe 
 | reward =+15:00 
@@ -5405,7 +5407,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 | reward_icon =y
 }}
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_190527.png
 | name =AlphaBET 
 | description =Prestige Alpha for the first time 
 | reward =Unlocks Automation for Ranking Up 
@@ -5414,7 +5416,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 }}
 |-
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_190532.png
 | name =Matter Out of Hand 
 | description =Reach 1.00e10,000+ Atoms 
 | reward =+350 
@@ -5422,7 +5424,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 | reward_icon =y
 }}
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_190537.png
 | name =Third Tier's The Charm 
 | description =Reach Tier 3+ 
 | reward =+350 
@@ -5430,7 +5432,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 | reward_icon =y
 }}
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_190544.png
 | name =A Googol of Plague 
 | description =Reach 1.00e100+ Plague Points 
 | reward =+300 
@@ -5439,7 +5441,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 }}
 |-
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_190549.png
 | name =An Inside Job 
 | description =Craft a Level 125+ Endoplasmic 
 | reward =+15:00 
@@ -5447,7 +5449,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 | reward_icon =y
 }}
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_190553.png
 | name =Beyond the Event Horizon 
 | description =Reach Singularity 110+ 
 | reward =+400 
@@ -5455,7 +5457,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 | reward_icon =y
 }}
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_190559.png
 | name =Twenty and Rising 
 | description =Reach Rank 20+ 
 | reward =350+ 
@@ -5464,7 +5466,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 }}
 |-
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_190604.png
 | name =Refined to Perfection 
 | description =Purchase Refine node 150 
 | reward =+15:00 
@@ -5472,15 +5474,15 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 | reward_icon =
 }}
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_190613.png
 | name =Dense be Design 
 | description =Upgrade Essence Density to Level 50+ 
 | reward =Endoplasmic Reticulum upgrades no longer spend Virus Points. Unlocks automation for ER upgrades 
-| reward_type =achievement 
+| reward_type =ach 
 | reward_icon =
 }}
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_190619.png
 | name =A Billion Beyond 
 | description =Reach a Singularity Multiplier of 1.00e9+ 
 | reward =+400 
@@ -5489,7 +5491,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 }}
 |-
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_190625.png
 | name =Seven-Hundredth 
 | description =Reach Tetr 1+ 
 | reward =You will fet the maximum available rank on Rank Up 
@@ -5497,7 +5499,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 | reward_icon =
 }}
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_190631.png
 | name =Gamma Online 
 | description =Generate 0.1+ Gamma Particels per second 
 | reward =Unlocks Automation for Alpha Particle Upgrades 
@@ -5505,7 +5507,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 | reward_icon =
 }}
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_190637.png
 | name =Power to a Hundred 
 | description =Reach an Attack Exponent of 100+ 
 | reward =+350 
@@ -5514,7 +5516,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 }}
 |-
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_190642.png
 | name =BetaGam 
 | description =Prestige Beta Particles for the first time 
 | reward =Unlocks Automation for Tiering Up 
@@ -5522,7 +5524,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 | reward_icon =
 }}
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_190649.png
 | name =Stacking the Impossible 
 | description =Reach Tetr 3+ 
 | reward =+15:00 
@@ -5530,7 +5532,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 | reward_icon =y
 }}
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_190652.png
 | name =N.P.K 
 | description =Ascend Singularity Tree Node 1 to Ascension 100+ 
 | reward =Unlock automation for Singularity Tree 
@@ -5539,7 +5541,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 }}
 |-
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_190656.png
 | name =The Alpha Infinity 
 | description =Reach 1.80e308+ Alpha Particles 
 | reward =+350 
@@ -5547,7 +5549,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 | reward_icon =y
 }}
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_190700.png
 | name =A Prime Constellation 
 | description =Obtain a Prime+ Simgular Zodiac 
 | reward =+400 
@@ -5555,7 +5557,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 | reward_icon =y
 }}
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_190704.png
 | name =Written in the Stars 
 | description =Obtain a Level 100+ Singular Zodiac 
 | reward =+15:00 
@@ -5564,7 +5566,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 }}
 |-
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_190709.png
 | name =Rock in Peace 
 | description =Have all sacrificed Special Minerals at Level 100+ 
 | reward =+15:00 
@@ -5572,7 +5574,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 | reward_icon =y
 }}
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_190715.png
 | name =Fifth Gear 
 | description =Reach Pent 1+ 
 | reward =You will get the maximum available tier on Tier Up 
@@ -5580,7 +5582,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 | reward_icon =
 }}
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_190720.png
 | name =Beyond the Fifth Dimension 
 | description =Reach Pent 2+ 
 | reward =Unlocks Automation for Beta Particles Upgrades 
@@ -5589,7 +5591,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 }}
 |-
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_190727.png
 | name =Rainbow Powers 
 | description =Obtain a Rainbow+1 Common Zodiac through Unity 
 | reward =+450 
@@ -5597,7 +5599,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 | reward_icon =y
 }}
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_190732.png
 | name =Three Steps Beyond Reality 
 | description =Reach Pent 3+ 
 | reward =+15:00 
@@ -5605,7 +5607,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 | reward_icon =y
 }}
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_190738.png
 | name =Another Node, Another Fortune 
 | description =Purchase Refine Node 160 
 | reward =+400 
@@ -5614,7 +5616,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 }}
 |-
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_190742.png
 | name =Alpha Overlord 
 | description =Reach 1.00e1,000+ Alpha Particles 
 | reward =+15:00 
@@ -5622,7 +5624,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 | reward_icon =y
 }}
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_190747.png
 | name =Capped Beyond Belief 
 | description =Purchase 1,000+ Alpha Particle Generators 
 | reward =+400 
@@ -5630,7 +5632,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 | reward_icon =y
 }}
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_190751.png
 | name =You Know the Number 
 | description =Reach Rank 67+ 
 | reward =+15:00 
@@ -5639,7 +5641,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 }}
 |-
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_190756.png
 | name =Towering Ambition 
 | description =Reach Tetr 10+ 
 | reward =Unlocks Automation for Gamma Particles Upgrades 
@@ -5647,7 +5649,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 | reward_icon =
 }}
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_190802.png
 | name =The Ones Have Aligned 
 | description =Reach a Singularity Multiplier of x1.11e11+ 
 | reward =+15:00 
@@ -5655,7 +5657,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 | reward_icon =y
 }}
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_190809.png
 | name =Stacking the Pyramid 
 | description =Reach Pent 5+ 
 | reward =+450 
@@ -5664,7 +5666,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 }}
 |-
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_190813.png
 | name =Gold Beyond Counting 
 | description =Reach 1.00e100+ of all golden tarot resources 
 | reward =15:00 
@@ -5672,7 +5674,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 | reward_icon =y
 }}
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_190817.png
 | name =The Spectrum Has Converged 
 | description =Sacrifice Relic 70 
 | reward =+15:00 
@@ -5680,7 +5682,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 | reward_icon =y
 }}
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_190821.png
 | name =Cellular Megafactory 
 | description =Craft a Level 200+ Endoplasmic Reticulum 
 | reward =+450 
@@ -5689,7 +5691,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 }}
 |-
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_190827.png
 | name =Gamma Reborn 
 | description =Prestige Gamma Particles for the first time 
 | reward =Unlocks Automation for Tetring Up 
@@ -5697,7 +5699,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 | reward_icon =
 }}
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_190831.png
 | name =Pent-Up Power 
 | description =Reach Pent 7+ 
 | reward =+15:00 
@@ -5705,7 +5707,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 | reward_icon =y
 }}
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_190835.png
 | name =Triple-Digit Club 
 | description =Reach Rank 100+ 
 | reward =450+ 
@@ -5714,7 +5716,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 }}
 |-
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_190840.png
 | name =Pocket Change 
 | description =Reach e1.00e18+ Gold 
 | reward =+450 
@@ -5722,7 +5724,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 | reward_icon =y
 }}
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_190844.png
 | name =Don't Blink 
 | description =Sacrifice Relic 73 
 | reward =+500 
@@ -5730,7 +5732,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 | reward_icon =y
 }}
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_190848.png
 | name =A Singular Obsession 
 | description =Reach Singularity 120+ 
 | reward =+30:00 
@@ -5739,7 +5741,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 }}
 |-
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_190855.png
 | name =Ultimate Destiny 
 | description =Obtain an Ultima Singular Zodiac 
 | reward =+15:00 
@@ -5747,7 +5749,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 | reward_icon =y
 }}
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_190859.png
 | name =Twenty Layers Deep 
 | description =Reach Tetr 20+ 
 | reward =+450 
@@ -5755,7 +5757,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 | reward_icon =y
 }}
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_190904.png
 | name =Refinement Gone Wild 
 | description =Reach 6.66e66,666+ Refine Points 
 | reward =+666 
@@ -5764,7 +5766,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 }}
 |-
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_190908.png
 | name =A Spark of Potential 
 | description =Obtain your first Spark 
 | reward =+250 
@@ -5772,7 +5774,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 | reward_icon =y
 }}
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_190911.png
 | name =Learning to Shine 
 | description =Reach Spark Mastery 10+ 
 | reward =Unlocks Automation for Penting Up 
@@ -5780,7 +5782,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 | reward_icon =
 }}
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_190916.png
 | name =Making the Grade 
 | description =Obtain a Spark of rarity C or higher 
 | reward =+300 
@@ -5789,7 +5791,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 }}
 |-
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_190922.png
 | name =Alpha Unbound 
 | description =Reach e100,000+ Alpha Particles 
 | reward =+500 
@@ -5797,7 +5799,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 | reward_icon =y
 }}
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_190926.png
 | name =Every Shade of Spark 
 | description =Have Sparks of all 10 colors 
 | reward =Unlocks the Spawn Spark macro block 
@@ -5805,7 +5807,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 | reward_icon =
 }}
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_190930.png
 | name =Penthouse 
 | description =Reach Pent 9+ 
 | reward =Unlocks Automation for Delta Particles Upgrades 
@@ -5814,15 +5816,15 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 }}
 |-
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_190934.png
 | name =The Power of Expanding 
 | description =Reach 11,000+ Epsilon 
-| reward ={{Keyword|achievement|Refine Node 148 effect is applied every 15 levels instead}} +350 
+| reward ={{Keyword|ach|Refine Node 148 effect is applied every 15 levels instead}} +350 
 | reward_type =souls 
 | reward_icon =y
 }}
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_190937.png
 | name =An A in Every Branch 
 | description =Upgrade all 16 A nodes in the Epsilon Tree to Level 1+ 
 | reward =+15:00 
@@ -5830,7 +5832,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 | reward_icon =y
 }}
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_190944.png
 | name =A Thousand Reflections 
 | description =Reach Level 1,000+ Crystal Mirror 
 | reward =+450 
@@ -5839,7 +5841,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 }}
 |-
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_190950.png
 | name =Room for One More 
 | description =Purchase Refine Node 180 
 | reward =+500 
@@ -5847,7 +5849,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 | reward_icon =y
 }}
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_190953.png
 | name =A Well-Aged Zodiac 
 | description =Obtain a Level 5,000+ Common Zodiac 
 | reward =+15:00 
@@ -5855,7 +5857,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 | reward_icon =y
 }}
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_190958.png
 | name =Epsilon on Tap 
 | description =Generate 2+ Epsilon per second 
 | reward =+400 
@@ -5864,7 +5866,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 }}
 |-
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_191002.png
 | name =Room to Expand 
 | description =Reach an Epsilon Capacity of 20,000+ 
 | reward =+400 
@@ -5872,7 +5874,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 | reward_icon =y
 }}
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_191007.png
 | name =Sparks of Genius 
 | description =Reach Spark Mastery 10,000+ 
 | reward =Unlocks the Delete Spark macro block 
@@ -5880,7 +5882,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 | reward_icon =
 }}
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_191012.png
 | name =The Ultimate Constellation 
 | description =Equip all 12 Singular Zodiacs at Ultima rarity 
 | reward =+600 
@@ -5889,7 +5891,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 }}
 |-
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_191019.png
 | name =Quarter-Century Tower 
 | description =Reach Tetr 25+ 
 | reward =+15:00 
@@ -5897,7 +5899,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 | reward_icon =Yak.png
 }}
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_191023.png
 | name =Still Rising 
 | description =Reach Rank 150+ 
 | reward =+20:00 
@@ -5905,7 +5907,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 | reward_icon =y
 }}
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_191027.png
 | name =Galactic Destiny 
 | description =Obtain a Galactic+ Common Zodiac 
 | reward =You can get Galactic+ Common Zodiacs through Unity 
@@ -5914,7 +5916,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 }}
 |-
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_191031.png
 | name =Universal Exposure 
 | description =Reach a 4.00e40+ Infected in the Universe 
 | reward =+500 
@@ -5922,15 +5924,15 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 | reward_icon =y
 }}
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_191034.png
 | name =Epsilon Reserves 
 | description =Reach 100,000+ Epsilon 
-| reward ={{Keyword|achievement|Refine Node 148 effect is applied every 10 levels instead}} +15:00 
+| reward ={{Keyword|ach|Refine Node 148 effect is applied every 10 levels instead}} +15:00 
 | reward_type =time flux 
 | reward_icon =y
 }}
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_191038.png
 | name =Top of the Class 
 | description =Obtain a Spark of rarity S or higher 
 | reward =Unlocks automatic Spark deletion 
@@ -5939,7 +5941,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 }}
 |-
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_191043.png
 | name =High Five, Times Three 
 | description =Reach Pent 15+ 
 | reward =+30:00 
@@ -5947,7 +5949,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 | reward_icon =y
 }}
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_191047.png
 | name =Epsilon Flow 
 | description =Generate 10+ Epsilon per second 
 | reward =+15:00 
@@ -5955,7 +5957,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 | reward_icon =y
 }}
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_191109.png
 | name =The Heart of the Tree 
 | description =Purchase the ε upgrade in the Epsilon Tree 
 | reward =+600 
@@ -5964,7 +5966,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 }}
 |-
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_191112.png
 | name =A Thousand Points to Grow 
 | description =Purchase a total of 1,000+ Epsilon Tree Points 
 | reward ={{Keyword|achievement|Unlocks automatic Spark spawning}} +500 
@@ -5972,7 +5974,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 | reward_icon =y
 }}
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_191116.png
 | name =Five Goudred Strong 
 | description =Reach Rank 500+ 
 | reward =+750 
@@ -5980,7 +5982,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 | reward_icon =y
 }}
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_191120.png
 | name =Refinement Beyond Reason 
 | description =Reach e1,000,000+ Refine Points 
 | reward =+30:00 
@@ -5989,7 +5991,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 }}
 |-
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_191124.png
 | name =Here Comes the Sun 
 | description =Complete The Sun Tarot Challenge 
 | reward =+1000 
@@ -5997,7 +5999,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 | reward_icon =y
 }}
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_191128.png
 | name =A Star Is Sparked 
 | description =Obtain a Star Spark 
 | reward =+1000 
@@ -6005,7 +6007,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 | reward_icon =y
 }}
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_191132.png
 | name =Epsilon Torrent 
 | description =Generate 100+ Epsilon per second 
 | reward =+650 
@@ -6014,7 +6016,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 }}
 |-
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_191138.png
 | name =Five Times Five 
 | description =Reach Pent 25+ 
 | reward =+650 
@@ -6022,7 +6024,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 | reward_icon =y
 }}
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_191142.png
 | name =Singular Persistance 
 | description =Reach Singularity 145+ 
 | reward =+650 
@@ -6030,7 +6032,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 | reward_icon =y
 }}
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_191146.png
 | name =Twice the Reflection 
 | description =Reach Level 2,000+ Crystal Mirror 
 | reward =+15:00 
@@ -6039,7 +6041,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 }}
 |-
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_191150.png
 | name =A Sign of Mastery 
 | description =Purchase Relic 75 
 | reward =+650 
@@ -6047,7 +6049,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 | reward_icon =y
 }}
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_191154.png
 | name =An Atom of Infinity 
 | description =Reach e500,000+ Atoms 
 | reward =+15:00 
@@ -6055,7 +6057,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 | reward_icon =y
 }}
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_191157.png
 | name =Stellar Veteran 
 | description =Obtain a Level 500+ Singular Zodiac 
 | reward =+650 
@@ -6064,7 +6066,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 }}
 |-
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_191202.png
 | name =Refine Print 
 | description =Purchase Refine Node 200 
 | reward =+30:00 
@@ -6072,7 +6074,7 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 | reward_icon =y
 }}
 {{Achievement/NormalRowItem
-| icon = 
+| icon = Screenshot_2026-12-13_191205.png
 | name =Branch Manager 
 | description =Ascend Singularity Tree Node 1 to Ascension 1,000 (max) 
 | reward =+1000 
@@ -6124,7 +6126,8 @@ Dilation Tree TOP-4, MID-4 and BOT-4<br> upgrades are 30% stronger <ref>Achievem
 ** Added 5 new Achievements (#671 to #675) 
 ** Added 3 new secret achievements (#56 to #58)
 *<insert version>
-** Add 95 new achievements (#676 to #770)
+** Add 95 new achievements (#676 to #770) without icons
+**
 <noinclude>{{#titleicon_file:icon_tab_ach.png}}</noinclude>
 [[Category:General Gameplay]][[Category:Achievements]]
 {{Main navbox}}

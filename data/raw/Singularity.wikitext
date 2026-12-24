@@ -12,10 +12,496 @@ Upon unlocking, you may perform your first Singularity, which will reset the fol
 * Plague
 * Your current Atom count
 
-After your first Singularity, you will need 1.8e308 Atoms to perform a Singularity again.
+After your first Singularity, you will need 1.8e308 Atoms to perform a Singularity again, and this requirement will begin increasing later.
 
 ==== Atoms ====
 Singularity is centered around Atoms, which multiply themselves every second based on your Singularity Multiplier. This multiplier is increased when performing a Singularity, based on all of your Singularity Mult factors.
+{| class="wikitable mw-collapsible mw-collapsed"
+! colspan="2" |Singularity Requirements
+|-
+|Count
+|Cost
+|-
+|1
+|1e308
+|-
+|2
+|1e308
+|-
+|3
+|1e308
+|-
+|4
+|1e308
+|-
+|5
+|1e308
+|-
+|6
+|1e308
+|-
+|7
+|1e308
+|-
+|8
+|1e308
+|-
+|9
+|1e308
+|-
+|10
+|1e308
+|-
+|11
+|1e320
+|-
+|12
+|1e340
+|-
+|13
+|1e360
+|-
+|14
+|1e380
+|-
+|15
+|1e400
+|-
+|16
+|1e420
+|-
+|17
+|1e440
+|-
+|18
+|1e460
+|-
+|19
+|1e480
+|-
+|20
+|1e500
+|-
+|21
+|1e520
+|-
+|22
+|1e536
+|-
+|23
+|1e552
+|-
+|24
+|1e568
+|-
+|25
+|1e584
+|-
+|26
+|1e600
+|-
+|27
+|1e616
+|-
+|28
+|1e632
+|-
+|29
+|1e648
+|-
+|30
+|1e664
+|-
+|31
+|1e680
+|-
+|32
+|1e696
+|-
+|33
+|1e712
+|-
+|34
+|1e728
+|-
+|35
+|1e744
+|-
+|36
+|1e760
+|-
+|37
+|1e776
+|-
+|38
+|1e792
+|-
+|39
+|1e808
+|-
+|40
+|1e824
+|-
+|41
+|1e840
+|-
+|42
+|1e856
+|-
+|43
+|1e872
+|-
+|44
+|1e888
+|-
+|45
+|1e904
+|-
+|46
+|1e920
+|-
+|47
+|1e936
+|-
+|48
+|1e952
+|-
+|49
+|1e968
+|-
+|50
+|1e984
+|-
+|51
+|1e1000
+|-
+|52
+|1e1010
+|-
+|53
+|1e1020
+|-
+|54
+|1e1030
+|-
+|55
+|1e1040
+|-
+|56
+|1e1050
+|-
+|57
+|1e1060
+|-
+|58
+|1e1070
+|-
+|59
+|1e1080
+|-
+|60
+|1e1090
+|-
+|61
+|1e1100
+|-
+|62
+|1e1110
+|-
+|63
+|1e1120
+|-
+|64
+|1e1130
+|-
+|65
+|1e1140
+|-
+|66
+|1e1150
+|-
+|67
+|1e1160
+|-
+|68
+|1e1170
+|-
+|69
+|1e1180
+|-
+|70
+|1e1190
+|-
+|71
+|1e1200
+|-
+|72
+|1e1271
+|-
+|73
+|1e1344
+|-
+|74
+|1e1419
+|-
+|75
+|1e1496
+|-
+|76
+|1e1575
+|-
+|77
+|1e1656
+|-
+|78
+|1e1739
+|-
+|79
+|1e1824
+|-
+|80
+|1e1911
+|-
+|81
+|1e2000
+|-
+|82
+|1e2091
+|-
+|83
+|1e2184
+|-
+|84
+|1e2279
+|-
+|85
+|1e2376
+|-
+|86
+|1e2475
+|-
+|87
+|1e2576
+|-
+|88
+|1e2679
+|-
+|89
+|1e2784
+|-
+|90
+|1e2891
+|-
+|91
+|1e3000
+|-
+|92
+|1e3111
+|-
+|93
+|1e3224
+|-
+|94
+|1e3339
+|-
+|95
+|1e3456
+|-
+|96
+|1e3575
+|-
+|97
+|1e3696
+|-
+|98
+|1e3819
+|-
+|99
+|1e3944
+|-
+|100
+|1e4071
+|-
+|101
+|1e4200
+|-
+|102
+|1e4620
+|-
+|103
+|1e5082
+|-
+|104
+|1.58e5590
+|-
+|105
+|1.65e6149
+|-
+|106
+|1.38e6764
+|-
+|107
+|3.59e7440
+|-
+|108
+|4.09e8184
+|-
+|109
+|1.18e9003
+|-
+|110
+|2.4e9903
+|-
+|111
+|5.22e10893
+|-
+|112
+|1.23e11983
+|-
+|113
+|2.5e13181
+|-
+|114
+|3.46e14499
+|-
+|115
+|3.11e15949
+|-
+|116
+|2.76e17544
+|-
+|117
+|7.7e19298
+|-
+|118
+|5.95e21228
+|-
+|119
+|4.49e23351
+|-
+|120
+|6.57e25686
+|-
+|121
+|3.16e28255
+|-
+|122
+|1.12e31081
+|-
+|123
+|1.42e34189
+|-
+|124
+|1.17e37608
+|-
+|125
+|7.53e41368
+|-
+|126
+|5.82e45505
+|-
+|127
+|2.19e50056
+|-
+|128
+|9.45e55061
+|-
+|129
+|1.48e60568
+|-
+|130
+|9.78e66624
+|-
+|131
+|3.08e73287
+|-
+|132
+|1.73e80616
+|-
+|133
+|7.28e88677
+|-
+|134
+|4.45e97545
+|-
+|135
+|1.63e107300
+|-
+|136
+|1.71e118030
+|-
+|137
+|1.81e129833
+|-
+|138
+|3.83e142816
+|-
+|139
+|1.74e157098
+|-
+|140
+|1.16e172808
+|-
+|141
+|7.47e190088
+|-
+|142
+|5.76e209097
+|-
+|143
+|3.44e230007
+|-
+|144
+|1.95e253008
+|-
+|145
+|1.31e278309
+|-
+|146
+|1.07e306140
+|-
+|147
+|1.08e336754
+|-
+|148
+|2.74e370429
+|-
+|149
+|2.4e407472
+|-
+|150
+|4.16e448219
+|-
+|151
+|3.82e493041
+|-
+|152
+|5.49e542345
+|-
+|153
+|2.06e596580
+|-
+|154
+|2.21e656238
+|-
+|155
+|1.51e721862
+|-
+|156
+|2.5e794048
+|-
+|157
+|1.73e873453
+|-
+|158
+|3.64e960798
+|-
+|159
+|2.61e1056878
+|-
+|160
+|1.81e1162566
+|}
 
 == Buffs & Penalties ==
 At various atom thresholds you will gain a buff or penalty. These buffs/penalties are only applied if your current atom count is at or above the threshold. Many of these buffs/penalties can be modified via the Mineral and Singularity refine tree nodes, as well as Relic 69. You can view your current buffs/penalties in the lower, right-hand corner of the main Singularity tab.
@@ -31,7 +517,7 @@ At various atom thresholds you will gain a buff or penalty. These buffs/penaltie
 |1,000,000
 |^1
 |Atoms Gain
-|Unlocked and improved with Relic 69
+|Unlocked and improved with Relic 69, achievement 680 reduces threshold to 1
 |-
 |PENALTY
 |1e10
@@ -43,7 +529,7 @@ At various atom thresholds you will gain a buff or penalty. These buffs/penaltie
 |1e32
 |^1.05
 |Sacrifice Dust Gain
-|
+|Achievement 680 reduces threshold to 1
 |-
 |PENALTY
 |1e50
@@ -55,7 +541,7 @@ At various atom thresholds you will gain a buff or penalty. These buffs/penaltie
 |1e128
 |^1.01
 |Sacrifice Dust Gain
-|
+|Achievement 680 reduces threshold to 1
 |-
 |PENALTY
 |1.40e154
@@ -67,7 +553,7 @@ At various atom thresholds you will gain a buff or penalty. These buffs/penaltie
 |1e200
 |x10
 |Spread Power
-|
+|Achievement 680 reduces threshold to 1
 |-
 |PENALTY
 |1.6e256
@@ -85,7 +571,7 @@ At various atom thresholds you will gain a buff or penalty. These buffs/penaltie
 |1e400
 |^1.03
 |Sacrifice Dust Gain
-|
+|Achievement 680 reduces threshold to 1
 |-
 |PENALTY
 |1e500
@@ -97,39 +583,84 @@ At various atom thresholds you will gain a buff or penalty. These buffs/penaltie
 |1.00e600
 |^1.01
 |Spread Power
-|
+|Achievement 680 reduces threshold to 1
 |-
 |PENALTY
 |1.00e1000
-|^0.014
-|Atoms Gain
+|^0.033
+| rowspan="16" |Atoms Gain
 |Weakened with Singularity Tree Node 6.2
 |-
 |PENALTY
 |1.00e2000
 |^0.5
-|Atoms Gain
 |
 |-
 |PENALTY
 |1.00e3000
-|^0.333
-|Atoms Gain
+|^0.667
 |
 |-
 |PENALTY
 |1.00e5000
+|^0.5
+|Weakened with RN156
+|-
+|PENALTY
+|1.00e10,000
+|^0.02
+|Weakened with RN157 and Blue [[Particles#Sparks|Spark]]
+|-
+|PENALTY
+|1.00e25,000
+|^0.1
+|Weakened with [[Particles#Epsilon Tree|Epsilon Tree Node]] A2
+|-
+|PENALTY
+|1.00e50,000
 |^0.2
-|Atoms Gain
 |
 |-
 |PENALTY
-|1.00e10000
+|e100,000
 |^0.1
-|Atoms Gain
-|Seems to prevent post-endgame progression
-|}*Values stated to be unmodifiable may be modifiable later in progression
-
+|
+|-
+|PENALTY
+|e200,000
+|^0.05 (1/20)
+|
+|-
+|PENALTY
+|e500,000
+|^0.02 (1/50)
+| rowspan="2" |These two seem to prevent endgame progression (especially the last Singularities milestone)
+|-
+|PENALTY
+|e1e6
+|^0.01 (1/100)
+|-
+|PENALTY
+|e1e9
+|^0.001 (1/1000)
+| rowspan="5" |From a test build (they are therefore unconfirmed and will likely change)
+|-
+|PENALTY
+|e1e10
+|^(1/10000)
+|-
+|PENALTY
+|e1e11
+|^(1/100000)
+|-
+|PENALTY
+|e1e12
+|^(1/1e6)
+|-
+|PENALTY
+|e1e15
+|^(1/1e100)
+|}
 == Singularity Mult Gain Factors ==
 Whenever you Singularize you will gain a bonus to Singularity Mult which determines the speed at which you gain atoms. Various factors increase the amount of Singularity Mult gained when you Singularize and you will unlock more as you progress.
 {| class="wikitable"
@@ -169,12 +700,28 @@ Whenever you Singularize you will gain a bonus to Singularity Mult which determi
 |-
 |Completed Swords Tarot Challenges
 | rowspan="4" |Respective King Tarot Challenge completion
+(Also modified by Refine Node 168)
 |-
 |Completed Wands Tarot Challenges
 |-
 |Completed Pentacles Challenges
 |-
 |Completed Cups Challenges
+|-
+|Particle Rank
+|Rank 3
+|-
+|Particle Tier
+|Tier 5
+|-
+|Particle Tetr
+|Tetr 8
+|-
+|Particle Pent
+|Pent 5
+|-
+|Spark Mastery
+|Refine Node 181
 |}
 
 == Milestones ==
@@ -354,10 +901,10 @@ Singularities, Atom amount, and your Singularity Multiplier will begin providing
 You start with 4 total effects, but you can unlock more through various means.(mainly Refine Nodes,only 3 are exceptions)
 {| class="wikitable"
 |+Effects List
-! colspan="2" |Singularity Count Effects
-|-
 !Effect
 !Unlock Condition 
+|-
+! colspan="2" |Singularity Count Effects
 |-
 |Gold Gain ^
 |Have Effects unlocked
@@ -377,6 +924,9 @@ You start with 4 total effects, but you can unlock more through various means.(m
 |RfP Gain
 |RN134
 |-
+|Mastery Gain on Spark Spawn
+|Singularity 128 Milestone
+|-
 ! colspan="2" |Atom Effects
 |-
 |Golden Resources Gain
@@ -386,6 +936,12 @@ You start with 4 total effects, but you can unlock more through various means.(m
 |-
 |Luck
 |1e2700 Atom Milestone
+|-
+|Particle Generator Base (Max Atoms)
+|1e6000 Atom Milestone
+|-
+|Refine Points (Max Atoms)
+|1e10,000 Atom Milestone
 |-
 ! colspan="2" |Singularity Multiplier Effects
 |-
@@ -400,8 +956,16 @@ You start with 4 total effects, but you can unlock more through various means.(m
 |-
 |Luck
 |RN135
+|-
+|Alpha and Beta Generators Base
+|Refine Node 146
+|-
+|All Generators Base
+|Refine Node 155
 |}
 ''For effect scaling formulas, see below.''
+
+Atom effects in green are based on Max Atoms, while all other effects are based on current Atom count.
 
 == Tree ==
 [[File:Screenshot 2026-08-11 103117.png|thumb|The Singularity Tree]]
@@ -479,10 +1043,11 @@ Unlocked at 5 Singularities. Each individual tree node can be levelled up multip
 |.001
 |1e1000
 |}
+All Singularity Tree nodes are capped at 1000 Ascensions.
 
 == Houses ==
 [[File:Screenshot 2026-08-11 103128.png|thumb|The Houses tab]]
-Unlocked at 32 Singularities. An advanced version of Astrology; you get a Singular Zodiac when Singularizing with 1e1000 Atoms or more. Zodiacs must be placed in their matching House on the circle. Each spot is numbered with roman numerals, starting with I at the west, and moving counter-clockwise. A second effect is unlocked at the Divine rarity, and a third is unlocked at Rainbow rarity (inaccessible as of writing). Each Singular Zodiac also has a level just like Common Zodiacs, and this level is based on the two Singular Zodiac Level multipliers from Singularity Mult and Count, which multiplied together gives your expected level.
+Unlocked at 32 Singularities. An advanced version of Astrology; you get a Singular Zodiac when Singularizing with 1e1000 Atoms or more. Zodiacs must be placed in their matching House on the circle. Each spot is numbered with roman numerals, starting with I at the west, and moving counter-clockwise. A second effect is unlocked at the Divine rarity, and a third is unlocked at Rainbow rarity. Each Singular Zodiac also has a level just like Common Zodiacs, and this level is based on the two Singular Zodiac Level multipliers from Singularity Mult and Count, which multiplied together gives your expected level.
 {| class="wikitable"
 |+Singular zodiac effects
 !House
@@ -566,6 +1131,15 @@ Unlocked at 32 Singularities. An advanced version of Astrology; you get a Singul
 ''Zodiacs of the same element provide the same 3 boosts.''
 
 == Nerd zone ==
+
+=== Penalty Reduction formula ===
+P = original penalty (divisor, so ^0.125 ==> ^(1/8) ==> P = 8)
+
+R = penalty reduction
+
+<math>ReducedPenalty = \frac{1}{1+\frac{P-1}{R}}</math>
+
+(for example, 1.8e308 penalty divided by 5 is ^0.125 / 5 ==> <math>\frac{1}{1+\frac{8-1}{5}}</math> ==> 1/(2.2) ≈ 0.417 )
 
 === Singularity Mult Gain formula (unconfirmed) ===
 <math>\frac{T}{Mult^{\frac{0.5}{STN6.1}}}</math>
