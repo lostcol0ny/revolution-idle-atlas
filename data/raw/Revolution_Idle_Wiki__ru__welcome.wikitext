@@ -1,0 +1,7 @@
+{{Main page box/start
+| title = Добро пожаловать на официальную {{SITENAME}}!
+}}
+[[Special:Statistics|Активных редакторов — {{NUMBEROFACTIVEUSERS}}]] · [[Special:Statistics|Статей — {{NUMBEROFARTICLES}}]]
+
+Сначала ознакомьтесь с [[Meta:Rules|правилами вики]]. Затем изучайте материалы, создавайте новые статьи и дополняйте существующие.
+{{Main page box/end}}<noinclude>[[Category:Main page boxes]][[Category:RU translation]]<!-- EN: https://revolutionidle.wiki.gg/wiki/Revolution_Idle_Wiki/welcome?oldid=2992 | https://revolutionidle.wiki.gg/wiki/Revolution_Idle_Wiki/welcome?action=history | CC BY-SA 4.0 --></noinclude><!-- don't edit this line -->

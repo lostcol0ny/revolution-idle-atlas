@@ -1,0 +1,24 @@
+{{Main page box/start
+ | title = Навигация
+ | class = centered-content
+}}
+<div class="mp-links columns-3">
+*{{MP link|Революция|link=Revolution/ru|image=Icon tab revo.png|size=64px}}
+*{{MP link|Бесконечность|link=Infinity|image=Icon tab inf.png|size=64px}}
+*{{MP link|Вечность|link=Eternity|image=Icon tab etern.png|size=64px}}
+*{{MP link|Единство|link=Unity|image=Icon tab unity.png|size=64px}}
+*{{MP link|Атаки|link=Attacks|image=Icon tab att.png|size=64px}}
+*{{MP link|Минералы|link=Minerals|image=Icon tab minerals.png|size=64px}}
+
+
+*{{MP link|Автоматизация|link=Automations|image=Icon tab auto.png|size=64px}}
+*{{MP link|Временной Поток|link=Time Flux|image=Icon tab flux.png|size=64px}}
+*{{MP link|Достижения|link=Achievements|image=Icon tab ach.png|size=64px}}
+*{{MP link|Статистика|link=Statistics|image=Icon tab stats.png|size=64px}}
+*{{MP link|Настройки|link=Options|image=Icon tab opt.png|size=64px}}
+*{{MP link|Магазин душ|link=Soul Shop|image=Icon tab shop.png|size=64px}}
+
+
+*{{MP link|Прохождение|link=Walkthrough|image=Icon hint.png|size=64px}}
+</div>
+{{Main page box/end}}<noinclude>[[Category:Main page boxes]][[Category:RU translation]]<!-- EN: https://revolutionidle.wiki.gg/wiki/Revolution_Idle_Wiki/Index?oldid=3008 | https://revolutionidle.wiki.gg/wiki/Revolution_Idle_Wiki/Index?action=history | CC BY-SA 4.0 --></noinclude>

@@ -1,0 +1,10 @@
+{{Main page box/start
+| title = Об игре Revolution Idle
+}}
+[[File:Revo logo.png|frameless|center]]
+
+
+Эта вики посвящена Revolution Idle — инкрементальной игре с пассивным прогрессом для iOS, Android и Windows, которую выпустила компания [https://www.onigaming.net/ Oni Gaming].
+
+<!-- <div style="text-align:right">[[Revolution Idle|Read more...]]</div>  -->
+{{Main page box/end}}<noinclude>[[Category:Main page boxes]][[Category:RU translation]]<!-- EN: https://revolutionidle.wiki.gg/wiki/Revolution_Idle_Wiki/about?oldid=1780 | https://revolutionidle.wiki.gg/wiki/Revolution_Idle_Wiki/about?action=history | CC BY-SA 4.0 --></noinclude><!-- don't edit this line -->
