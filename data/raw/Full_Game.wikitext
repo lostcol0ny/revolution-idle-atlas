@@ -1,0 +1,52 @@
+Max Score: about e1.5e38 - e2e38
+
+Max Infinities: about e800,000 - e850,000
+
+Max IP: about e1.5e45 - e2.5e45
+
+Max Eternities: about e500,000 - e550,000
+
+Max EP: about e2e11 - e2.5e11
+
+Unities: about 1e8,000 - 1e8,500
+
+Max Mult Gain: about e5.5e17 - e6.5e17
+
+Max Asc Power: about 1e70,000 - 1e80,000
+
+Max Lap Speed Mult: about e675,000 - e725,000
+
+Max Game Speed Mult: about 1e75,000 - 1e80,000
+
+Max P.Mult: about e8e12 - e9e12
+
+Max P.Exponent: about 1,400 - 1,500
+
+Max Exponent: about 2.5e19 - 3e19
+
+Max GP: about e2e92 - e4e92
+
+Max Gen Exp: about 6e20 - 8e20
+
+Max Gen Mult: about e17,500,000 - e18,000,000 (SUPER SOFTCAP)
+
+Max Star Base: about 1e5,200 - 1e5,500
+
+Max Eternity Reward:
+
+# Asc Power: about 1e60,000 - 1e65,000
+# Lap Speed: about 1e60,000 - 1e65,000
+# Mult Gain: about 1e60,000 - 1e65,000
+# Infinity Gain: about 1e75,000 - 1e80,000
+# Generator Power: about 1e67,500 - 1e72,500
+# Stardust Gain: about 1e6,000,000 - 1e6,500,000
+
+Max AP: about 2e25 - 2.5e25
+
+Max LP: about e2.5e18 - e3.5e18
+
+Max RP: about 1.5e18 - 2e18
+
+Max Supernova: about 410 - 420
+
+[leave unfinished]

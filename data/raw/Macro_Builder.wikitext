@@ -12,9 +12,9 @@ On the left side is the macro builder workspace for the currently selected macro
 On the right side is a panel with configuration options and information for the currently selected macro slot. 
 [[File:Macro Builder Workspace.png|thumb|The Macro Builder Workspace]]
 From top to bottom on the right panel:
-* Current Macro Slot: When the macro builder is first unlocked, a total of 3 macros slots are available. The dropdown menu will change the currently selected macro slot and the [[File:Add 64.png|20x20px]] button will create a new macro (if a slot is available). Additional macro slots can be purchased for [[Soul Shop|{{keyword|soul|5000}}]] {{icon|soul_icon}} each.
+* Current Macro Slot: When the macro builder is first unlocked, a total of 3 macros slots are available. The dropdown menu will change the currently selected macro slot and the [[File:Add.jpeg|23x23px]] button will create a new macro (if a slot is available). Additional macro slots can be purchased for [[Soul Shop|{{keyword|soul|5000}}]] {{icon|soul_icon}} each.
 * Macro Name: Displays the currently selected macro slot name. Can be edited using the pencil button.
-* Loop Mode: Displays the current loop mode for the macro slot. There are 3 types of loop: Once[[File:Once loop mode.png]], Loop [[File:Loop mode.png]] and Ping Pong[[File:Pingpong loop mode.png]]. "Once" will execute the macro only once, "Loop" will execute the macro in a continuous loop until stopped, and "Ping Pong" will run the macro from top to bottom, and then bottom to top, back and forth.
+* Loop Mode: Displays the current loop mode for the macro slot. There are 3 types of loop: Once (the [[File:Once2.jpeg|43x43px]] icon), Loop and Ping Pong. "Once" will execute the macro only once, "Loop" will execute the macro in a continuous loop until stopped, and "Ping Pong" will run the macro from top to bottom, and then bottom to top, back and forth.
 * Startup Execution: When enabled, the currently selected macro will automatically run when you open the game, after a delay of 30 seconds.
 * Logs: Enable to show a window that displays logs when the currently selected macro is run. Useful for debugging macros.
 * The Execution Bar: A button to start/stop/pause the current macro. Also displays the macro's current status.
@@ -103,7 +103,7 @@ Currently, there are a total of 30 blocks available, separated into categories: 
 |Free
 |[[File:Waituntil.png|center|64x64px]]
 |-
-| rowspan="24" |In-Game Events Blocks
+| rowspan="34" |In-Game Events Blocks
 |Prestige
 |Prestiges.
 |Free
@@ -197,6 +197,46 @@ Resets: VP, normal Minerals, Mineral Upgrades, and Merge Level.
 |[[Achievements|{{Keyword|ach|Ach. #423|}}]]
 |
 |-
+|Flush Special Minerals
+|
+|[[Achievements|{{Keyword|ach|Ach. #492|}}]]
+|
+|-
+|Enter Tarot Challenge
+|
+|[[Achievements|{{Keyword|ach|Ach. #520|}}]]
+|
+|-
+|Exit Tarot Challenge
+|
+|[[Achievements|{{Keyword|ach|Ach. #520|}}]]
+|
+|-
+|Enter Plague Stage
+|
+|[[Achievements|{{Keyword|ach|Ach. #550|}}]]
+|
+|-
+|Exit Plague Stage
+|
+|[[Achievements|{{Keyword|ach|Ach. #550|}}]]
+|
+|-
+|Craft ER
+|
+|[[Achievements|{{Keyword|ach|Ach. #563|}}]]
+|
+|-
+|Singularize
+|
+|[[Achievements|{{Keyword|ach|Ach. #640|}}]]
+|
+|-
+|Buy Singularity Tree Node
+|
+|[[Achievements|{{Keyword|ach|Ach. #646|}}]]
+|
+|-
 |Redirection*
 |Switches the view to a menu of your choice. Will fail if the menu isn't unlocked yet.
 |[[Soul Shop|{{keyword|soul|4500}}]] {{icon|soul_icon}}
@@ -222,6 +262,16 @@ Resets: VP, normal Minerals, Mineral Upgrades, and Merge Level.
 |[[Soul Shop|{{keyword|soul|3000}}]] {{icon|soul_icon}}
 |[[File:Skin.png|center|64x64px]]
 |-
+|Delete Spark
+|
+|[[Achievements|{{Keyword|ach|Ach. #746|}}]]
+|
+|-
+|Spawn Spark
+|
+|[[Achievements|{{Keyword|ach|Ach. #737|}}]]
+|
+|-
 | rowspan="2" |Notifications
 |Alert Message*
 |Displays a message at a specific time, either as a notification or a dialogue.
@@ -239,15 +289,15 @@ To add a block, either click on the "Add a block" button to add a block at the b
 [[File:A Macro block example.png|thumb|633x633px|An example Macro Block]]
 On each macro block, you can:
 
-* Duplicate the block using [[File:Copy 64.png|23x23px]]. The duplicated block will be added directly below the selected block.
+* Duplicate the block using [[File:Copy2.jpeg|23x23px]]. The duplicated block will be added directly below the selected block.
 * Add a new block directly below it using [[File:Macro Icon.png|24x24px]].
-* Move the block up or down using [[File:Arrow Up.png|24x24px]] or [[File:Arrow Down.png|23x23px]].
-* Delete the block using [[File:Cross 64.png|21x21px]].
+* Move the block up or down using [[File:Up_Arrow.jpeg|23x23px]] or [[File:Down Arrow.jpeg|23x23px]].
+* Delete the block using [[File:Delete.jpeg|23x23px]].
 * Additionally, some macro blocks have additional parameters; either dropdown, checkbox, or textbox which can be changed accordingly.
-[[File:Macro Break Loop.png|thumb|Special case when an If block is inside a Repeat block - the Break block becomes available]]
+[[File:Break3.jpeg|thumb|Special case when an If block is inside a Repeat block - the Break block becomes available]]
 Special cases exist for some macro blocks:
 
-* For If, Wait Until and Repeat Until blocks, there's an option to add one or more conditions using [[File:Add 64.png|20x20px]]. Multiple conditions can be combined with the AND, OR, and XOR operators.
+* For If, Wait Until and Repeat Until blocks, there's an option to add one or more conditions using [[File:Add.jpeg|23x23px]]. Multiple conditions can be combined with the AND, OR, and XOR operators.
 * For If, Repeat and Repeat Until blocks, blocks can be added inside the loop or conditions by clicking on the [[File:Macro Icon.png|23x23px]] button at the bottom-left of the block.
 * For If block, there's an option to add more logic branches using the "Else If" and "Else" buttons.
 * If the Wait Until or If blocks are inside a Repeat block, there's an option to break out of/exit the loop after the conditions of the block are met, by adding a "Break" block.

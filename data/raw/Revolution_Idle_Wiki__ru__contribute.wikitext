@@ -1,0 +1,7 @@
+{{Main page box/start
+| title = Как помочь вики
+}}
+{{SITENAME}} — вики, которую мы создаём вместе. Вносить правки может каждый. Чтобы редактировать большинство страниц, достаточно [[Special:UserLogin/signup|зарегистрироваться]]. Ваши правки помогут развивать вики и пригодятся другим игрокам.
+
+Подробнее об этом читайте на [[Meta:Community Portal|портале сообщества]]!
+{{Main page box/end}}<noinclude>[[Category:Main page boxes]][[Category:RU translation]]<!-- EN: https://revolutionidle.wiki.gg/wiki/Revolution_Idle_Wiki/contribute?oldid=2943 | https://revolutionidle.wiki.gg/wiki/Revolution_Idle_Wiki/contribute?action=history | CC BY-SA 4.0 --></noinclude><!-- don't edit this line -->
